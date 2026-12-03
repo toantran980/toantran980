@@ -15,7 +15,6 @@ I've implemented a bunch of projects, but my current focus is [My Local Agent](h
 - DevOps & Cloud: Docker, Git, GitHub Actions, Linux, Azure
 
 **Fun facts**:
-- I tried skydive once, despite being terrified of heights.
 - I love dogs and cats.
-- Hobbies: food, movies, musics, gym.
+- Hobbies: food, movies, musics,, and gym.
 
