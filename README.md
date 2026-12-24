@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 604 commits in the past year, 17 pull requests, 0 issues, 1 stars, 32 repos, 0 followers"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 606 commits in the past year, 17 pull requests, 0 issues, 1 stars, 32 repos, 0 followers"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="641 contributions in the past year, current streak 1 days, longest 9 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="643 contributions in the past year, current streak 1 days, longest 9 days"></picture>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/toantran980/Patient-Call-QA"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Patient-Call-QA: Local workspace for reviewing voice agent patient calls. Python. LiveKit, FastAPI"></picture></a>
+<a href="https://github.com/toantran980/SignMe"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="SignMe: Mobile app that translates sign language gestures to text and speech. JavaScript. React Native, Expo, ML"></picture></a>
 <a href="https://github.com/toantran980/Health-Tracker-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Health-Tracker-Agent: AI health and wellness tracker. Python. AI agent, Health"></picture></a>
 </p>
 
