@@ -1,0 +1,194 @@
+{
+  "username": "toantran980",
+  "name": "TOAN TRAN",
+  "role": "New-grad software engineer focused on AI",
+  "location": "United States",
+  "about": [
+    {
+      "message": "build: focusing on My Local Agent",
+      "date": "now"
+    },
+    {
+      "message": "goal: entry-level role in real AI integration",
+      "date": "now"
+    },
+    {
+      "message": "ship: ML, LLM, full-stack and mobile apps",
+      "date": "so far"
+    },
+    {
+      "message": "chore: love dogs, cats, food, movies, music, gym",
+      "date": "always"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "LangGraph",
+      "icon": "langgraph"
+    },
+    {
+      "name": "LangChain",
+      "icon": "langchain"
+    },
+    {
+      "name": "PyTorch",
+      "icon": "pytorch"
+    },
+    {
+      "name": "Hugging Face",
+      "icon": "huggingface"
+    },
+    {
+      "name": "Ollama",
+      "icon": "ollama"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "Spring Boot",
+      "icon": "springboot"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    }
+  ],
+  "projects": [
+    {
+      "name": "my-local-agent",
+      "url": "https://github.com/toantran980/my-local-agent",
+      "description": "Local-first AI agent stack with Ollama, MCP tool servers and hybrid RAG.",
+      "language": "Python",
+      "tags": [
+        "Ollama",
+        "MCP",
+        "RAG"
+      ]
+    },
+    {
+      "name": "LLM-Chart-Generator",
+      "url": "https://github.com/toantran980/LLM-Chart-Generator",
+      "description": "Turns text or PDFs into editable Mermaid diagrams.",
+      "language": "TypeScript",
+      "tags": [
+        "React",
+        "Express",
+        "LLM"
+      ]
+    },
+    {
+      "name": "Patient-Call-QA",
+      "url": "https://github.com/toantran980/Patient-Call-QA",
+      "description": "Local workspace for reviewing voice agent patient calls.",
+      "language": "Python",
+      "tags": [
+        "LiveKit",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "Health-Tracker-Agent",
+      "url": "https://github.com/toantran980/Health-Tracker-Agent",
+      "description": "AI health and wellness tracker.",
+      "language": "Python",
+      "tags": [
+        "AI agent",
+        "Health"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/toantran980",
+      "icon": "github"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://ttran-portfolio.vercel.app",
+      "icon": "globe"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/toan-tran00",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Discord",
+      "url": "https://discordapp.com/users/363465475864395786",
+      "icon": "discord"
+    },
+    {
+      "label": "Email",
+      "url": "ttran39587@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "instagram"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F1F8FD",
+      "border": "#D2E5F3",
+      "text": "#0B1822",
+      "muted": "#566D7F",
+      "squares": [
+        "#DFEDF8",
+        "#BADFF8",
+        "#76C0F2",
+        "#1F86CC",
+        "#0A5A91"
+      ]
+    },
+    "dark": {
+      "card": "#0A1118",
+      "border": "#1A2B3A",
+      "text": "#F1F8FD",
+      "muted": "#8DA4B7",
+      "squares": [
+        "#0F1F2C",
+        "#103A58",
+        "#19618F",
+        "#3AA6E8",
+        "#8FD3FF"
+      ]
+    }
+  }
+}
