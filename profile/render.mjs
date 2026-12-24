@@ -166,19 +166,18 @@ function stack(c) {
 
 function stats(c) {
   const { t } = c;
-  const items = [['Commits', data.commits], ['PRs', data.prs], ['Issues', data.issues], ['Stars', data.stars], ['Repos', data.repos]];
+  const items = [['Commits', data.commits], ['PRs', data.prs], ['Repos', data.repos], ['Contributions', data.total]];
   const max = Math.log10(Math.max(1, ...items.map(i => i[1])) + 1);
-  let out = c.text(28, 42, 'GitHub stats', { weight: 700 }) +
-    c.text(602, 42, `${num(data.followers)} followers`, { size: 15, fill: t.muted, anchor: 'end' });
+  let out = c.text(28, 42, 'GitHub stats', { weight: 700 });
   items.forEach(([label, v], i) => {
-    const x = 50 + i * 113;
+    const x = 40 + i * 157;
     const blocks = v ? Math.max(1, Math.round(Math.log10(v + 1) / max * 9)) : 0;
     for (let b = 0; b < blocks; b++)
       out += c.sq(x + 20, 282 - b * 23, 38, t.squares[b > 6 ? 4 : b > 2 ? 3 : 2], { cls: 'drop', r: 6, d: i * 0.25 + b * 0.12 }).replace('height="38"', 'height="20"');
     out += c.text(x + 39, 294 - blocks * 23, num(v), { weight: 700, size: 19, anchor: 'middle', cls: 'fade', d: 1.2 + i * 0.25 });
     out += c.text(x + 39, 324, label, { size: 15, fill: t.muted, anchor: 'middle' });
   });
-  out += c.text(28, 62, 'Commits: past year. Log scale.', { size: 12, fill: t.muted });
+  out += c.text(28, 62, 'Commits and contributions: past year. Log scale.', { size: 12, fill: t.muted });
   return out;
 }
 
@@ -291,8 +290,8 @@ const href = u => (u.includes('@') && !u.includes(':') ? `mailto:${u}` : u);
 const cards = [
   ['header', 1280, 420, `${cfg.name}, ${cfg.role}, ${cfg.location}`, header],
   ['about', 1280, 270, `About me: ${cfg.about.map(a => a.message).join('; ')}`, about],
-  ['stack', 1280, 348, `Stack: ${cfg.stack.map(x => x.name).join(', ')}`, stack],
-  ['stats', 630, 360, `${s.isSample ? 'Sample data. ' : ''}GitHub stats: ${data.commits} commits in the past year, ${data.prs} pull requests, ${data.issues} issues, ${data.stars} stars, ${data.repos} repos, ${data.followers} followers`, stats, s],
+  ['stack', 1280, 36 + Math.ceil(Math.min(16, cfg.stack.length) / 8) * 156, `Stack: ${cfg.stack.map(x => x.name).join(', ')}`, stack],
+  ['stats', 630, 360, `${s.isSample ? 'Sample data. ' : ''}GitHub stats: ${data.commits} commits in the past year, ${data.prs} pull requests, ${data.repos} repos, ${data.total} contributions in the past year`, stats, s],
   ['languages', 630, 360, `${s.isSample ? 'Sample data. ' : ''}Languages by code size`, languages, s],
   ['streak', 1280, 260, `${s.isSample ? 'Sample data. ' : ''}${data.total} contributions in the past year, current streak ${streaks().current.length} days, longest ${streaks().best.length} days`, streak, s],
   ['projects', 1280, 80, 'Projects', projectsHeading],

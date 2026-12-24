@@ -27,20 +27,8 @@
       "icon": "python"
     },
     {
-      "name": "Java",
-      "icon": "openjdk"
-    },
-    {
-      "name": "TypeScript",
-      "icon": "typescript"
-    },
-    {
-      "name": "JavaScript",
-      "icon": "javascript"
-    },
-    {
-      "name": "C++",
-      "icon": "cplusplus"
+      "name": "PyTorch",
+      "icon": "pytorch"
     },
     {
       "name": "LangGraph",
@@ -49,10 +37,6 @@
     {
       "name": "LangChain",
       "icon": "langchain"
-    },
-    {
-      "name": "PyTorch",
-      "icon": "pytorch"
     },
     {
       "name": "Hugging Face",
@@ -67,24 +51,8 @@
       "icon": "fastapi"
     },
     {
-      "name": "Spring Boot",
-      "icon": "springboot"
-    },
-    {
-      "name": "Node.js",
-      "icon": "nodedotjs"
-    },
-    {
       "name": "PostgreSQL",
       "icon": "postgresql"
-    },
-    {
-      "name": "Docker",
-      "icon": "docker"
-    },
-    {
-      "name": "React",
-      "icon": "react"
     }
   ],
   "projects": [
