@@ -1,9 +1,9 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="TOAN TRAN, New-grad software engineer focused on AI, United States"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="TOAN TRAN, New-grad AI Software Engineer, United States"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: build: focusing on My Local Agent; goal: entry-level role in real AI integration; ship: ML, LLM, full-stack and mobile apps; chore: love dogs, cats, food, movies, music, gym"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: build: focusing on My Local Agent; goal: entry-level AI software engineer role; ship: ML, LLM, full-stack and mobile apps; chore: love dogs, cats, food, movies, music, gym"></picture>
 </p>
 
 <p align="center">
@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 606 commits in the past year, 17 pull requests, 0 issues, 1 stars, 32 repos, 0 followers"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 608 commits in the past year, 17 pull requests, 0 issues, 1 stars, 32 repos, 0 followers"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="643 contributions in the past year, current streak 1 days, longest 9 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="645 contributions in the past year, current streak 1 days, longest 9 days"></picture>
 </p>
 
 <p align="center">
