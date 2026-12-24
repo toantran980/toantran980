@@ -111,13 +111,14 @@
       ]
     },
     {
-      "name": "Patient-Call-QA",
-      "url": "https://github.com/toantran980/Patient-Call-QA",
-      "description": "Local workspace for reviewing voice agent patient calls.",
-      "language": "Python",
+      "name": "SignMe",
+      "url": "https://github.com/toantran980/SignMe",
+      "description": "Mobile app that translates sign language gestures to text and speech.",
+      "language": "JavaScript",
       "tags": [
-        "LiveKit",
-        "FastAPI"
+        "React Native",
+        "Expo",
+        "ML"
       ]
     },
     {
