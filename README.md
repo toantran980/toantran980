@@ -7,16 +7,16 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, Java, TypeScript, JavaScript, C++, LangGraph, LangChain, PyTorch, Hugging Face, Ollama, FastAPI, Spring Boot, Node.js, PostgreSQL, Docker, React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, PyTorch, LangGraph, LangChain, Hugging Face, Ollama, FastAPI, PostgreSQL"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 608 commits in the past year, 17 pull requests, 0 issues, 1 stars, 32 repos, 0 followers"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 610 commits in the past year, 17 pull requests, 32 repos, 647 contributions in the past year"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="645 contributions in the past year, current streak 1 days, longest 9 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="647 contributions in the past year, current streak 1 days, longest 9 days"></picture>
 </p>
 
 <p align="center">
